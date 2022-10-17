@@ -8,4 +8,4 @@
 * https://www.educba.com/python-database-connection/
 
 ### Assurance Cases
-* 
+* https://www.cisa.gov/uscert/bsi/articles/knowledge/assurance-cases/arguing-security-creating-security-assurance-cas
