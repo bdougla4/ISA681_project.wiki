@@ -11,9 +11,9 @@
 ### Hosting Python Servers
 * https://www.youtube.com/watch?v=vyCboBjK4us
 
-###Password Creation
+### Password Creation
 * https://cybernews.com/best-password-managers/how-to-create-a-strong-password/#:~:text=As%20such%2C%20strong%20passwords%20consist,for%20one%20that's%20even%20longer
 
-###Scrabble Rules
+### Scrabble Rules
 * https://www.playmeo.com/how-many-scrabble-letters/
 * https://www.playmeo.com/face-value-scrabble-tiles/
