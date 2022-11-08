@@ -7,6 +7,8 @@
 
 ### Database Connection and Management
 * https://www.educba.com/python-database-connection/
+* https://www.digitalocean.com/community/tutorials/how-to-install-phpmyadmin-from-source-debian-10
+* https://www.educba.com/mariadb-versions/?source=leftnav  (MariaDB)
 
 ### Hosting Python Servers
 * https://www.youtube.com/watch?v=vyCboBjK4us
